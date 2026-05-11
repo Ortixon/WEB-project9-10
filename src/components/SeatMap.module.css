@@ -1,0 +1,123 @@
+.wrapper {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-left: 8px;
+}
+
+.dot.free { background: #d1fae5; border: 1.5px solid #6ee7b7; }
+.dot.selected { background: #bfdbfe; border: 1.5px solid #60a5fa; }
+.dot.booked { background: #fee2e2; border: 1.5px solid #fca5a5; }
+
+.trainShape {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1.5px solid #e5e7eb;
+}
+
+.frontMark {
+  text-align: center;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  gap: 6px;
+}
+
+.seat {
+  aspect-ratio: 1;
+  border-radius: 6px;
+  border: 1.5px solid transparent;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.12s;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.seat.free {
+  background: #d1fae5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+.seat.free:hover {
+  background: #a7f3d0;
+  transform: scale(1.08);
+}
+
+.seat.selected {
+  background: #3b82f6;
+  border-color: #2563eb;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.seat.booked {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #991b1b;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.placeholder {
+  text-align: center;
+  padding: 40px;
+  color: #9ca3af;
+}
+
+.placeholder span {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.placeholder p {
+  font-size: 0.9rem;
+}
+
+.selectedInfo {
+  margin-top: 14px;
+  padding: 10px 14px;
+  background: #eff6ff;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  color: #1e40af;
+  font-weight: 600;
+}
